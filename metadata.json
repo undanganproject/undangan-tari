@@ -1,0 +1,6 @@
+{
+  "name": "Undangan Tari & Ikhsan",
+  "description": "Website undangan pernikahan digital responsive dengan musik, countdown, rsvp, dan edit nama penerima.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
